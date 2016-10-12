@@ -4,7 +4,7 @@ ptrace
 ------
 ### Sources
 * [généralités sur ptrace, exemple de wine](http://askubuntu.com/questions/146160/what-is-the-ptrace-scope-workaround-for-wine-programs-and-are-there-any-risks#153970)
-* [Page wikipédia](https://en.wikipedia.org/wiki/Ptrace)
+* [Page wikipédia](https://en.wikipedia.org/wiki/Ptrace)  
 ### Informations tirées
 ptrace est un appel système (syscall), c'est-à-dire une fonction primitive fournie par le noyau. Comme les autres syscall, ptrace est appelable directement dans un programme C (`<sys/ptrace.h>`).
 coder un déboggeur
