@@ -4,6 +4,8 @@ Trouvailles autour des déboggeurs
 sécurité sous Linux
 -------------------
 ### sources
+* [page wikipédia LSM](https://fr.wikipedia.org/wiki/Linux_Security_Modules)
+* [les différents LSM](http://www.elinux.org/Security#Linux_Kernel_Security_Modules)
 * [bribes sur Yama](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
 * [conférence sur Capsicum](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
 * [compétences de Capsicum](http://www.cl.cam.ac.uk/research/security/capsicum/)
