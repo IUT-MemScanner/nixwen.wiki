@@ -3,6 +3,10 @@ Trouvailles autour des déboggeurs
 
 sécurité sous Linux
 -------------------
+### sources
+* [bribes sur Yama](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
+* [conférence sur Capsicum](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
+### informations tirées
 Avant une quelconque politique de sécurité, il existe un framework qui sert de base commune : Linux Security Modules (abrégé LSM). LSM fait partie intégrante du noyau Linux.
 Des LSM (implémentations de ce framework) viennent alors définir la politique de sécurité. A l'heure actuelle, 5 sont reconnus par le noyau officiel (de la plus ancienne à la plus récente) :
 * AppArmor
@@ -22,7 +26,6 @@ ptrace est un appel système (syscall), c'est-à-dire une fonction primitive fou
 Bien entendu, comme tout outil, il est utilisable à des fins malveillantes, c'est pourquoi son utilisation est restreinte.
 coder un déboggeur
 ------------------
-### sources
-* [accompagnement pas-à-pas, mine d'informations](http://t-a-w.blogspot.fr/2007/03/how-to-code-debuggers.html)  
-### informations tirées
+[accompagnement pas-à-pas, mine d'informations](http://t-a-w.blogspot.fr/2007/03/how-to-code-debuggers.html)  
+
 
