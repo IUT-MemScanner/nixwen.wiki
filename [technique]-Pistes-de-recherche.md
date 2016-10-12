@@ -6,6 +6,7 @@ sécurité sous Linux
 ### sources
 * [bribes sur Yama](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
 * [conférence sur Capsicum](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
+* [compétences de Capsicum](http://www.cl.cam.ac.uk/research/security/capsicum/)
 ### informations tirées
 Avant une quelconque politique de sécurité, il existe un framework qui sert de base commune : Linux Security Modules (abrégé LSM). LSM fait partie intégrante du noyau Linux.
 Des LSM (implémentations de ce framework) viennent alors définir la politique de sécurité. A l'heure actuelle, 5 sont reconnus par le noyau officiel (de la plus ancienne à la plus récente) :
@@ -14,6 +15,7 @@ Des LSM (implémentations de ce framework) viennent alors définir la politique 
 * Smack
 * TOMOYO Linux
 * Yama
+* Capsicum (isolation forte des logiciels / fonctionnalités du système, détail fin des permissions)
 
 ptrace
 ------
