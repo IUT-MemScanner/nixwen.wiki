@@ -18,6 +18,7 @@ Des LSM (implémentations de ce framework) viennent alors définir la politique 
 * Smack
 * TOMOYO Linux
 * Yama
+
 On peut également citer Capsicum, plus récent, qui a la particularité d'isoler fortement les logiciels ou les fonctionnalités du système et de détailler finement les permissions.
 
 ptrace
