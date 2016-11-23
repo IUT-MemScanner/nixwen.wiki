@@ -10,6 +10,13 @@ sécurité sous Linux
 * [conférence sur Capsicum](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
 * [fonctionnalités de Capsicum](http://www.cl.cam.ac.uk/research/security/capsicum/)
 
+### Ouvrages
+Pistes d'ouvrages au CDI, avec : (cote) [en lecture]. A vérifier s'ils nous sont utiles ; certains sont dans la bibliographie des modules d'ISI et de PSE.
+* Computer systems, a programmer's perspective,  Bryant and O'Hallaron, (890-128) [patrick]
+* Computer architecture, a quantitative approach, Hennessy and Patterson, (890-28)
+* Computer Organizarion and design, the hardware/software interface, Hennessy and Patterson, (890-27)
+* Architecture de l'ordinateur, Tanenbaum, (890-25)
+
 ### informations tirées  
 Avant une quelconque politique de sécurité, il existe un framework qui sert de base commune : Linux Security Modules (abrégé LSM). LSM fait partie intégrante du noyau Linux, bien que remis en cause lors de son implantation dans le noyau Linux 2.6 pour des raisons de sécurité. Cependant, dû à l'évolution du noyau et de LSM, cette critique n'est plus d'actualité.
 Des LSM (implémentations de ce framework) viennent alors définir la politique de sécurité. A l'heure actuelle, 5 sont reconnus par le noyau officiel (de la plus ancienne à la plus récente) :
