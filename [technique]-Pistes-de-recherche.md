@@ -45,3 +45,14 @@ coder un déboggeur
 [accompagnement pas-à-pas + mine d'informations](http://t-a-w.blogspot.fr/2007/03/how-to-code-debuggers.html)  
 
 
+---
+
+Récupération du domaine du programme et du stack
+-----------
+
+```bash
+cat maps | grep "\[stack\]" | cut -d "-" -f1 # debut du stack
+cat maps | grep "\[stack\]" | cut -d " " -f1 | cut -d "-" -f2 # fin du stack
+cat maps | grep "zsh$" | head -1 | cut -d "-" -f1 # debut du programme
+cat maps | grep "zsh$" | tail -1 | cut -d " " -f1 | cut -d "-" -f2 # fin du programme
+```
