@@ -9,5 +9,6 @@ Ce que nous avons fait
 Ce que nous prévoyons de faire (en ordre chronologique)
 -------------------
 * parsing de la mémoire
+* pouvoir faire des breakpoints
 * récupéré les données des d'un processus  
 * modifier des données d'un processus
