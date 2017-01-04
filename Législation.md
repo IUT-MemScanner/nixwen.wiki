@@ -14,9 +14,40 @@ ______
 [Article L122-6-1 III CPI](https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006069414&idArticle=LEGIARTI000006278920) : « La personne ayant le droit d’utiliser le logiciel peut sans l’autorisation de l’auteur observer, étudier ou tester le fonctionnement ou la sécurité de ce logiciel afin de déterminer les idées et principes qui sont à la base de n’importe quel élément du logiciel lorsqu’elle effectue toute opération de chargement, d’affichage, d’exécution, de transmission ou de stockage du logiciel qu’elle est en droit d’effectuer. »
 [voir source](http://www.app.asso.fr/informer/droit-du-logiciel/la-vie-du-logiciel/le-droit-des-utilisateurs/les-droits-accordes-aux-utilisateurs.html)
 
-## Expression et support légal des droits : licence.
-### Nature
-Une licence de logiciel est un contrat entre l'utilisateur et le titulaire des droits d'auteur.
+## Expression et support légal des droits
+
+TODO : insérer les paragraphes de clauses et types dans le paragraphe concerné (article wikipedia non clair quant au rattachement à la notion de licence ou de CLUF)
+
+L'article Wikipedia relatif aux licences logicielles indique que "pour le grand public, l'achat d'un logiciel revient en fait à obtenir une licence, puis à accepter le contrat de licence utilisateur final (CLUF)". Nous verrons ainsi dans cette section aux deux notions de licence logicielle et de CLUF.
+
+### Licence
+Une licence de logiciel est un contrat entre le titulaire des droits d'auteur et l'utilisateur (ou l'exploitant), accordant à ce dernier des droits d'utilisation du logiciel.
+Elle n'inclut pas de droits intellectuels sur le logiciel. 
+Elle est souvent accompagnée d'un contrat de Licence Utilisateur Final (CLUF).
+
+###CLUF
+Le Contrat de Licence Utilisateur Final (CLUF), est un contrat liant l'éditeur du logiciel et une personne (physique OR morale ? TODO) installant le logiciel.
+Ce terme correspond à une traduction de End User License Agreement (EULA)
+
+### Types de licences :
+* Fixe : liée à une machine
+* Nominative : liée à un utilisateur (personne physique seulement ? TODO)
+* Flottante : nombre limité de machines pouvant l'utiliser au même momment (useful pour les parcs de machines)
+* Shareware ("partagicielle") : utilisation temporairement gratuite du logiciel (--> versions d'essais de logiciels)
+* Libre
+** GPL
+** BSD
+
+### Clauses
+TODO : problématique du vis caché (clause "as if" vs volonté des éditeurs de reconnaissance du logiciel en oeuvre manufacturée -pour protection contre duplication grâce au concept juridique du vol)
+* Protection de la propriété intellectuelle (lutte contre la rétro-ingénierie
+* Paiement contre utilisation du logiciel /*question HS : peut-on légalement facturer une acquisition (téléchargement, etc.) puis une utilisation */
+* Interdiction de copie
+* Enregistrement de données par le propriétaire du logiciel
+* Limitation géogrpahique d'utilisation (Etats, sites particulers --centrales nucléaires--)
+* Création de produits grâce au logiciel
+* "modification unilatérale du contrat sans remise en cause de l'agrément" (exemple d'AOL et son utilisation abusive)
+
 
 ## Pistes de recherche
 Etranger : "software law", "manipuling behaviour software"
