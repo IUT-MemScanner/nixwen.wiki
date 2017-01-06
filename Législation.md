@@ -35,9 +35,10 @@ Ce terme correspond à une traduction de End User License Agreement (EULA)
 * Flottante : nombre limité de machines pouvant l'utiliser au même momment (useful pour les parcs de machines)
 * Shareware ("partagicielle") : utilisation temporairement gratuite du logiciel (--> versions d'essais de logiciels)
 * Libre
-** GPL
-** BSD
-** Apache License
+ * GPL
+ * BSD
+ * MIT
+ * Apache License
 
 ### Clauses
 TODO : problématique du vis caché (clause "as if" vs volonté des éditeurs de reconnaissance du logiciel en oeuvre manufacturée -pour protection contre duplication grâce au concept juridique du vol)
