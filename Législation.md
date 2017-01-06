@@ -37,6 +37,7 @@ Ce terme correspond à une traduction de End User License Agreement (EULA)
 * Libre
 ** GPL
 ** BSD
+** Apache License
 
 ### Clauses
 TODO : problématique du vis caché (clause "as if" vs volonté des éditeurs de reconnaissance du logiciel en oeuvre manufacturée -pour protection contre duplication grâce au concept juridique du vol)
