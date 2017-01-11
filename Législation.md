@@ -28,6 +28,7 @@ Elle est souvent accompagnée d'un contrat de Licence Utilisateur Final (CLUF).
 ###CLUF
 Le Contrat de Licence Utilisateur Final (CLUF), est un contrat liant l'éditeur du logiciel et une personne (physique OR morale ? TODO) installant le logiciel.
 Ce terme correspond à une traduction de End User License Agreement (EULA)
+http://www2.ea.com/fr/legal
 
 ### Types de licences :
 * Fixe : liée à une machine
