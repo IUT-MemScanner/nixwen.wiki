@@ -59,6 +59,32 @@ CNIL
 legifrance.gouv.fr
 IEEE
 
+## Etranger
+
+exemple pris de la license éducative de Jetbrain
+
+>3. GRANT OF LICENSE
+
+>3.1. Unless Toolbox Subscription is expired or this Agreement is terminated in accordance with Section 10, and subject to the terms and conditions specified herein, JetBrains grants You a limited, non-exclusive and non-transferable license to use each Product covered by Toolbox Subscription for non-commercial, educational purposes only (including conducting academic research or providing educational services) for a period of 1 (one) year as follows:
+
+>(A) You may:
+
+>(i) Install and use any version of the Product covered by the Toolbox Subscription and listed at https://www.jetbrains.com/student on any number of Clients and on any operating system supported by the Product; use Software for non-commercial, educational purposes only, including conducting academic research or providing educational services; and
+
+>(ii) Make one backup copy of Product solely for archival purposes.
+
+>(B) You may not:
+
+>(i) Rent, lease, reproduce, modify, adapt, create derivative works of, distribute, sell, sublicense or transfer the Product, or provide access to the Product or Your JetBrains Account to a third party;
+
+>(ii) Reverse engineer, decompile, disassemble, modify, translate the Product, or make any attempt to discover the source code of the Product;
+
+>(iii) Remove or obscure any proprietary or other notices contained in the Product;
+
+>(iv) use Products for any commercial purposes.
+
+>3.2. Products are made available on a limited license or access basis, and no ownership right is conveyed to You, irrespective of the use of terms such as "purchase" or "sale." JetBrains has and retains all right, title and interest, including all intellectual property rights, in and to the Products any and all related or underlying technology, and any modifications or derivative works of the foregoing created by or for JetBrains, including without limitation as they may incorporate Feedback (as defined below).
+
 
 ## TODO
 Retrouver et listes les pistes infructueuses
