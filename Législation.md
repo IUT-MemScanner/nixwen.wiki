@@ -77,13 +77,14 @@ exemple pris de la license éducative de Jetbrain
 
 >(i) Rent, lease, reproduce, modify, adapt, create derivative works of, distribute, sell, sublicense or transfer the Product, or provide access to the Product or Your JetBrains Account to a third party;
 
->(ii) Reverse engineer, decompile, disassemble, modify, translate the Product, or make any attempt to discover the source code of the Product;
+>(ii) __Reverse engineer, decompile, disassemble, modify, translate the Product, or make any attempt to discover the source code of the Product__;
 
 >(iii) Remove or obscure any proprietary or other notices contained in the Product;
 
 >(iv) use Products for any commercial purposes.
 
 >3.2. Products are made available on a limited license or access basis, and no ownership right is conveyed to You, irrespective of the use of terms such as "purchase" or "sale." JetBrains has and retains all right, title and interest, including all intellectual property rights, in and to the Products any and all related or underlying technology, and any modifications or derivative works of the foregoing created by or for JetBrains, including without limitation as they may incorporate Feedback (as defined below).
+
 
 
 ## TODO
