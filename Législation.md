@@ -89,3 +89,7 @@ exemple pris de la license éducative de Jetbrain
 
 ## TODO
 Retrouver et listes les pistes infructueuses
+
+### Différents liens
+http://ifosslawbook.org/united-states-of-america/
+http://www.murielle-cahen.com/publications/logiciel-auteur.asp
