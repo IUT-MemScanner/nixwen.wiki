@@ -1,8 +1,11 @@
 Autour des déboggeurs
 =====================
 
-sécurité sous Linux
--------------------
+La sécurité sous Linux
+----------------------
+
+Afin de pouvoir tracer un processus voire agir dessus, des autorisations (hors aspect légal sont nécessaires). En effet la politique de sécurité du système va venir interférer.
+
 ### Sources
 * [page wikipédia LSM](https://fr.wikipedia.org/wiki/Linux_Security_Modules)
 * [les différents LSM](http://www.elinux.org/Security#Linux_Kernel_Security_Modules)
@@ -10,7 +13,7 @@ sécurité sous Linux
 * [conférence sur Capsicum](https://admin-ahead.com/forum/server-security-hardening/yama-lsm/)
 * [fonctionnalités de Capsicum](http://www.cl.cam.ac.uk/research/security/capsicum/)
 
-### Ouvrages
+### Ouvrages Pages
 Pistes d'ouvrages au CDI, avec : (cote) [en lecture]. A vérifier s'ils nous sont utiles ; certains sont dans la bibliographie des modules d'ISI et de PSE.
 * Computer systems, a programmer's perspective,  Bryant and O'Hallaron, (890-128) [patrick]
 * Computer architecture, a quantitative approach, Hennessy and Patterson, (890-28)
@@ -40,17 +43,14 @@ ptrace
 ptrace est un appel système (syscall), c'est-à-dire une fonction primitive fournie par le noyau. Comme les autres syscall, ptrace est appelable directement dans un programme C (`<sys/ptrace.h>`).  
 Bien entendu, comme tout outil, il est utilisable à des fins malveillantes, c'est pourquoi son utilisation est restreinte.
 
-Coder un déboggeur
-------------------
-[accompagnement pas-à-pas + mine d'informations](http://t-a-w.blogspot.fr/2007/03/how-to-code-debuggers.html)
+Autres liens ressources
+-----------------------
+[Codage pas-à-pas d'un déboggeur](http://t-a-w.blogspot.fr/2007/03/how-to-code-debuggers.html)
+[Présentation d'un développement POC (en anglais)](https://realm.io/news/tryswift-samuel-giddins-building-tiny-compiler-swift-ios/)
 
-Présenter un projet de programmation en tant que POC (Proof Of Concept), en anglais
------------------------------------------------------------------------
-https://realm.io/news/tryswift-samuel-giddins-building-tiny-compiler-swift-ios/
 
 Récupération du domaine du programme et du stack
 ------------------------------------------------
-
 ```bash
 grep "\[stack\]" maps | cut -d "-" -f1 # début du stack
 grep "\[stack\]" maps | cut -d " " -f1 | cut -d "-" -f2 # fin du stack
