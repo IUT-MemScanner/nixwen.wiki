@@ -4,7 +4,7 @@ Autour des déboggeurs
 La sécurité sous Linux
 ----------------------
 
-Afin de pouvoir tracer un processus voire agir dessus, des autorisations (hors aspect légal sont nécessaires). En effet la politique de sécurité du système va venir interférer.
+Afin de pouvoir tracer un processus voire agir dessus, des autorisations (hors aspect légal sont nécessaires). En effet la politique de sécurité du système va venir interférer.[technique] Document ressource
 
 ### Sources
 * [page wikipédia LSM](https://fr.wikipedia.org/wiki/Linux_Security_Modules)
