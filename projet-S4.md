@@ -24,11 +24,3 @@ Nous allons réaliser pour notre programme en plus de l'interface texte dans un 
 Si nous présentons notre projet lors des portes ouvertes nous devrons tester sur d'autre programme que le notre. Avec notre programme nous pouvons déjà modifier quelque petite chose sur le démineur installer par défaut (le nombres de drapeaux  :simple_smile: ). Nous devrons aussi amélioré notre petit programme de teste pour avoir des element autre que des valeur entière à rechercher.
 
 ## Améliorer la documentation du projet
-
-
-* demander le format d'affichage de list (unsign int, int, String)
-* gérer des parramtre pour nos commandes
-* tester avec des programmes que l'on a pas créer (j'ai tester avec le démineure, on changer facilement le nombre de drapeau)
-* tui ncurses/qt
- de nixwen
-* Implémenter size / modifier 
