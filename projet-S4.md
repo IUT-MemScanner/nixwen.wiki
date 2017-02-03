@@ -16,12 +16,19 @@ Mais dans la suite du projet nous aimerions faire plusieurs interface utilisateu
 A la fin du semestre 3 : Nous avions réaliser notre programme avec une interface texte sommaire qui utilisait des commandes, dans un soucis de temps nous nous etions pas trop occuper de cela au profit des fonctionnalités qui etais derrière.  
 Nous allons travailler à l'améliorer en demandant directement à l'utilisateur de passez en paramètre les données que la commande à besoins, au lieu de les demander explicitement à l'intérieur de la  commande. De plus nous allons essayer d'ajouter quelle fonctionnalité utilitaire principalement des indications tel que le status du programme suivi.
 
-## ... après manger la suite
+## `Nixwen`avec une interface graphique
+Nous allons réaliser pour notre programme en plus de l'interface texte dans un terminal une version graphique (qt, gtk...) et/ou en semi-graphique avec ncurses.
+
+
+## En vue d'une hypothétique présentation durant les portes ouvertes
+Si nous présentons notre projet lors des portes ouvertes nous devrons tester sur d'autre programme que le notre. Avec notre programme nous pouvons déjà modifier quelque petite chose sur le démineur installer par défaut (le nombres de drapeaux  :simple_smile: ). Nous devrons aussi amélioré notre petit programme de teste pour avoir des element autre que des valeur entière à rechercher.
+
+## Améliorer la documentation du projet
 
 
 * demander le format d'affichage de list (unsign int, int, String)
 * gérer des parramtre pour nos commandes
 * tester avec des programmes que l'on a pas créer (j'ai tester avec le démineure, on changer facilement le nombre de drapeau)
-* tui ncursed/qt
+* tui ncurses/qt
  de nixwen
 * Implémenter size / modifier 
