@@ -21,6 +21,6 @@ Nous allons réaliser pour notre programme en plus de l'interface texte dans un 
 
 
 ## En vue d'une hypothétique présentation durant les portes ouvertes
-Si nous présentons notre projet lors des portes ouvertes nous devrons tester sur d'autre programme que le notre. Avec notre programme nous pouvons déjà modifier quelque petite chose sur le démineur installer par défaut (le nombres de drapeaux  :simple_smile: ). Nous devrons aussi amélioré notre petit programme de teste pour avoir des element autre que des valeur entière à rechercher.
+Si nous présentons notre projet lors des portes ouvertes nous devrons tester sur d'autre programme que le notre. Avec notre programme nous pouvons déjà modifier quelque petite chose sur le démineur installer par défaut (le nombres de drapeaux  😄  ). Nous devrons aussi amélioré notre petit programme de teste pour avoir des element autre que des valeur entière à rechercher.
 
 ## Améliorer la documentation du projet
