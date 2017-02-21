@@ -22,7 +22,7 @@ Pistes d'ouvrages au CDI, avec : (cote) [en lecture]. A vérifier s'ils nous son
 
 ### Informations extraites  
 Avant une quelconque politique de sécurité, il existe un framework qui sert de base commune : Linux Security Modules (abrégé LSM). LSM fait partie intégrante du noyau Linux, bien que remis en cause lors de son implantation dans le noyau Linux 2.6 pour des raisons de sécurité. Cependant, dû à l'évolution du noyau et de LSM, cette critique n'est plus d'actualité.
-Des LSM (implémentations de ce framework) viennent alors définir la politique de sécurité. A l'heure actuelle, 5 sont reconnus par le noyau officiel (de la plus ancienne à la plus récente) :
+Des LSM (implémentations de ce framework) viennent alors définir la politique de sécurité. A l'heure actuelle, 5 sont reconnus par le noyau officiel (de* https://qt.developpez.com/doc/4.7/model-view-programming/#delegate-classes la plus ancienne à la plus récente) :
 * AppArmor
 * SELinux
 * Smack
@@ -39,15 +39,9 @@ ptrace
 * [page wikipédia](https://en.wikipedia.org/wiki/Ptrace)
 * [valeurs prises par ptrace_scope] (https://linux-audit.com/protect-ptrace-processes-kernel-yama-ptrace_scope/)
 
-### Informations extraites
+### Informations extraites* https://qt.developpez.com/doc/4.7/model-view-programming/#delegate-classes
 ptrace est un appel système (syscall), c'est-à-dire une fonction primitive fournie par le noyau. Comme les autres syscall, ptrace est appelable directement dans un programme C (`<sys/ptrace.h>`).  
 Bien entendu, comme tout outil, il est utilisable à des fins malveillantes, c'est pourquoi son utilisation est restreinte.
-
-Autres liens ressources
------------------------
-[Codage pas-à-pas d'un déboggeur](http://t-a-w.blogspot.fr/2007/03/how-to-code-debuggers.html)  
-[Présentation d'un développement POC (en anglais)](https://realm.io/news/tryswift-samuel-giddins-building-tiny-compiler-swift-ios/)
-
 
 Récupération du domaine du programme et du stack
 ------------------------------------------------
