@@ -31,6 +31,7 @@ Des LSM (implémentations de ce framework) viennent alors définir la politique 
 
 On peut également citer Capsicum, plus récent, qui a la particularité d'isoler fortement les logiciels ou les fonctionnalités du système et de détailler finement les permissions.
 
+
 ptrace
 ------
 
@@ -39,7 +40,7 @@ ptrace
 * [page wikipédia](https://en.wikipedia.org/wiki/Ptrace)
 * [valeurs prises par ptrace_scope] (https://linux-audit.com/protect-ptrace-processes-kernel-yama-ptrace_scope/)
 
-### Informations extraites* https://qt.developpez.com/doc/4.7/model-view-programming/#delegate-classes
+### Informations extraites
 ptrace est un appel système (syscall), c'est-à-dire une fonction primitive fournie par le noyau. Comme les autres syscall, ptrace est appelable directement dans un programme C (`<sys/ptrace.h>`).  
 Bien entendu, comme tout outil, il est utilisable à des fins malveillantes, c'est pourquoi son utilisation est restreinte.
 
